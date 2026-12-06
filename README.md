@@ -1,30 +1,29 @@
 
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=SHRIJA&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%7C%20Backend%20Development&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Shrija profile header" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SHRIJA&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%7C%20Backend%20Development&descAlignY=60&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=SHRIJA\&fontSize=75\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Java%20%7C%20Backend%20Development\&descAlignY=60\&descSize=17\&animation=fadeIn)" width="100%" alt="Shri ja profile header"/>
+<br/>
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%F0%9F%92%BB;Java+%26+Backend+Developer+%E2%9A%99%EF%B8%8F;Building+Enterprise+Applications+%F0%9F%9A%80;Turning+Ideas+Into+Working+Solutions+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Software+Engineer+%F0%9F%92%BB;Java+%26+Backend+Developer+%E2%9A%99%EF%B8%8F;Building+Enterprise+Applications+%F0%9F%9A%80;Turning+Ideas+Into+Working+Solutions+%E2%9C%A8)" alt="Typing animation"/>
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%F0%9F%92%BB;Java+%26+Backend+Developer+%E2%9A%99%EF%B8%8F;Building+Enterprise+Applications+%F0%9F%9A%80;Turning+Ideas+Into+Working+Solutions+%E2%9C%A8" alt="Typing animation" />
 
-\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/shrijakd](https://github.com/shrijakd)">
-\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-\<a href="mailto\:shrija295\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
-\<a href="[https://github.com/shrijakd?tab=repositories](https://github.com/shrijakd?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Repositories-Explore-238636?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repositories-Explore-238636?style=for-the-badge\&logo=github\&logoColor=white)" alt="Repositories"/>
-\</a>
+<a href="https://github.com/shrijakd">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
+<a href="mailto:shrija295@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/shrijakd?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=shrijakd&label=PROFILE+VIEWS&color=2C5364&style=for-the-badge](https://komarev.com/ghpvc/?username=shrijakd\&label=PROFILE+VIEWS\&color=2C5364\&style=for-the-badge)" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=shrijakd&label=PROFILE+VIEWS&color=2C5364&style=for-the-badge" alt="Profile views" />
 
-\</div>
+</div>
 
 ---
 
@@ -45,8 +44,6 @@ I enjoy understanding complex business requirements and transforming them into p
 - 🔍 Enjoy debugging, problem-solving, and improving existing systems
 - 🌱 Always learning and exploring better ways to build software
 
-\<br/>
-
 > "Great software isn't just about writing code. It's about solving problems that matter."
 
 ---
@@ -55,34 +52,34 @@ I enjoy understanding complex business requirements and transforming them into p
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,js](https://skillicons.dev/icons?i=java,python,c,cpp,js)" alt="Programming languages"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" alt="Programming languages" />
+</p>
 
 ### 🌐 Web Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,django,php](https://skillicons.dev/icons?i=html,css,bootstrap,django,php)" alt="Web development technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,django,php" alt="Web development technologies" />
+</p>
 
 ### 🗄️ Databases & Enterprise Technologies
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" alt="Database technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="Database technologies" />
+</p>
 
-\<p>
-\<img src="[https://img.shields.io/badge/IBM%20Domino-Enterprise%20Platform-4053D6?style=flat-square](https://img.shields.io/badge/IBM%20Domino-Enterprise%20Platform-4053D6?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/LotusScript-Development-4053D6?style=flat-square](https://img.shields.io/badge/LotusScript-Development-4053D6?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/SQL-Database%20Queries-4479A1?style=flat-square](https://img.shields.io/badge/SQL-Database%20Queries-4479A1?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Formula%20Language-Domino-6C3483?style=flat-square](https://img.shields.io/badge/Formula%20Language-Domino-6C3483?style=flat-square)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/IBM%20Domino-Enterprise%20Platform-4053D6?style=flat-square" alt="IBM Domino" />
+  <img src="https://img.shields.io/badge/LotusScript-Development-4053D6?style=flat-square" alt="LotusScript" />
+  <img src="https://img.shields.io/badge/SQL-Database%20Queries-4479A1?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/Formula%20Language-Domino-6C3483?style=flat-square" alt="Formula Language" />
+</p>
 
 ### 🔧 Tools & Development Environment
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,eclipse](https://skillicons.dev/icons?i=git,github,vscode,eclipse)" alt="Development tools"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" alt="Development tools" />
+</p>
 
 - IBM Domino Designer
 - Jira
@@ -96,7 +93,7 @@ I enjoy understanding complex business requirements and transforming them into p
 
 ### Software Engineer | Kuoni Tumlare
 
-\<text>📍 Delhi, India | February 2024 – Present\</text>
+📍 Delhi, India | February 2024 – Present
 
 Working on **DOS (Tour Management System)**, a core enterprise platform used to manage global group travel operations, itineraries, bookings, suppliers, and financial workflows.
 
@@ -118,41 +115,40 @@ Working on **DOS (Tour Management System)**, a core enterprise platform used to 
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/shrijakd](https://github.com/shrijakd)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=shrijakd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=shrijakd\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" alt="Shrija's GitHub statistics"/>
-\</a>
+<a href="https://github.com/shrijakd">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shrijakd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/shrijakd">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrijakd&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</a>
 
-\<a href="[https://github.com/shrijakd](https://github.com/shrijakd)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shrijakd&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shrijakd\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages"/>
-\</a>
+<br/><br/>
 
-\<br/>\<br/>
+<img src="https://streak-stats.demolab.com?user=shrijakd&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak" />
 
-\<img src="[https://streak-stats.demolab.com?user=shrijakd&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shrijakd\&theme=tokyonight\&hide_border=true)" width="75%" alt="GitHub contribution streak"/>
-
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shrijakd&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=shrijakd\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shrijakd&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 
-\</div>
+</div>
 
 ---
 
 ## 🐍 Watch My Contributions Come Alive!
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/shrijakd/shrijakd/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/shrijakd/shrijakd/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/shrijakd/shrijakd/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
 
-\</div>
+</div>
 
 ---
 
@@ -160,26 +156,26 @@ Working on **DOS (Tour Management System)**, a core enterprise platform used to 
 
 I'm always happy to connect with developers, exchange ideas, explore technologies, and collaborate on interesting engineering challenges.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/shrijakd](https://github.com/shrijakd)"> \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" alt="GitHub profile"/> \</a>
+<a href="https://github.com/shrijakd">
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+</a>
+<a href="https://github.com/shrijakd?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My_Repositories-238636?style=for-the-badge&logo=github" alt="Repositories" />
+</a>
+<a href="mailto:shrija295@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Let%27s_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-\<a href="[https://github.com/shrijakd?tab=repositories](https://github.com/shrijakd?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Explore-My_Repositories-238636?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-My_Repositories-238636?style=for-the-badge\&logo=github)" alt="Repositories"/>
-\</a>
-
-\<a href="mailto\:shrija295\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-\</a>
-
-\<br/>\<br/>
+<br/><br/>
 
 ### 💙 Thanks for visiting my profile!
 
 **Keep learning. Keep building. Keep growing.**
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" alt="Footer animation"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=130&section=footer" width="100%" alt="Profile footer" />
 
-\</div>
+</div>
